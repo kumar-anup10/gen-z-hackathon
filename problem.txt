@@ -1,0 +1,32 @@
+                              Problem statement details
+
+Health Sector 
+
+1. AI-powered Early Disease Detection
+    Build a mobile app that uses AI/ML models and simple health inputs (symptoms, vitals, lifestyle data) to predict risks of diseases like diabetes or hypertension at an early stage.
+2. Telemedicine for Rural Areas
+    Design a low-bandwidth telemedicine platform where patients in remote villages can connect with doctors, even with weak internet connectivity.
+3. Mental Health Companion
+    Create a chatbot or app that provides 24x7 mental health support, with features like stress-relief exercises, anonymous peer support, and access to professional counselors.
+
+Education Sector
+
+
+4. Personalized Learning Paths
+    Develop an AI-based tool that adapts curriculum and pace based on a student’s strengths and weaknesses, offering custom quizzes and content.
+5. Accessible Learning for Differently-abled Students
+    Build an app or platform that converts text-to-speech, speech-to-text, and sign language for making classrooms more inclusive.
+6. Gamified Skill Development
+    Create a gamified learning platform that helps students learn coding, math, or soft skills through interactive challenges, leaderboards, and virtual rewards.
+
+Social Sector
+
+
+7. Smart Waste Management
+    Build a system using IoT sensors and AI to track waste collection, segregation, and recycling efficiency in urban areas.
+8. Women Safety Application
+    Design a mobile app with real-time SOS alerts, location tracking, and AI-driven risk zone detection for women’s safety in cities.
+9. Employment & Skill Matching Portal
+    Develop a platform that matches unemployed youth with skill-based jobs or apprenticeships, integrating local businesses, NGOs, and government programs.
+10. Disaster Response & Relief Management
+    Create a real-time coordination platform where volunteers, NGOs, and authorities can share resources (food, medical aid, shelter) during natural disasters.
